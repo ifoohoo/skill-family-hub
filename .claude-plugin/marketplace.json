@@ -4,7 +4,7 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261128022100",
+  "version": "20261129003800",
   "plugins": [
     {
       "name": "foundation-adoption-review",
@@ -22,11 +22,11 @@
       "source": {
         "source": "github",
         "repo": "ifoohoo/release-skill",
-        "ref": "release-skill-v0.10.5",
-        "sha": "5844b325621c363173b17eb7b3a149baba506c52"
+        "ref": "release-skill-v0.11.0",
+        "sha": "9c17f8cb6eef3b2209dfc28a0b4f971354daf5b6"
       },
       "description": "Safe preparation and frozen GitHub/npm production publishing with full happy end verification",
-      "version": "0.10.5"
+      "version": "0.11.0"
     },
     {
       "name": "skill-failure-auditor",
@@ -44,11 +44,11 @@
       "source": {
         "source": "github",
         "repo": "ifoohoo/skill-family-audit",
-        "ref": "skill-family-audit-v1.1.67",
-        "sha": "c51e60cdb70fb779190f9c68d7d4b8837d88ad45"
+        "ref": "skill-family-audit-v1.1.68",
+        "sha": "75c7f37965706b7557e74948768c7726ae6f4b17"
       },
       "description": "Skill-family specification conformance, behavior, release and runtime auditing for skill-family plugins",
-      "version": "1.1.67"
+      "version": "1.1.68"
     },
     {
       "name": "skill-family-docs",

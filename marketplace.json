@@ -4,7 +4,7 @@
     "name": "ifoohoo"
   },
   "metadata": {
-    "version": "20261128022100"
+    "version": "20261129003800"
   },
   "plugins": [
     {
@@ -22,7 +22,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/release-skill",
-        "sha": "5844b325621c363173b17eb7b3a149baba506c52"
+        "sha": "9c17f8cb6eef3b2209dfc28a0b4f971354daf5b6"
       },
       "category": "DevOps",
       "strict": true

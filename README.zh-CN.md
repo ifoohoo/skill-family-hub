@@ -4,7 +4,7 @@
 
 面向 Claude Code、CodeBuddy/WorkBuddy、OpenAI Codex、Kimi Code 与 Qoder 的技能族全生命周期插件市场。收录进本市场的每个插件都绑定了经核验的 Git 标签与完整提交哈希。
 
-**市场版本：** `20261128022100`
+**市场版本：** `20261129003800`
 
 本仓库只发布多平台市场索引清单；各插件的业务代码、版本标签与发布记录均在其各自源仓库内独立维护。
 
@@ -69,9 +69,9 @@ git config --global --unset-all \
 | 插件 | 版本 | 源仓库 | Claude Code | CodeBuddy | Codex | Kimi Code | Qoder |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | foundation-adoption-review | 0.39.2 | `ifoohoo/foundation-adoption-review` · [在线文档](https://ifoohoo.github.io/skill-family-foundation-site/) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| release-skill | 0.10.5 | `ifoohoo/release-skill` | ✓ | ✓ | ✓ | ✓ | ✓ |
+| release-skill | 0.11.0 | `ifoohoo/release-skill` | ✓ | ✓ | ✓ | ✓ | ✓ |
 | skill-failure-auditor | 1.1.20 | `ifoohoo/skill-failure-auditor` | ✓ | ✓ | ✓ | ✓ | — |
-| skill-family-audit | 1.1.67 | `ifoohoo/skill-family-audit` | ✓ | ✓ | ✓ | — | — |
+| skill-family-audit | 1.1.68 | `ifoohoo/skill-family-audit` | ✓ | ✓ | ✓ | — | — |
 | skill-family-docs | 0.7.0 | `ifoohoo/skill-family-docs` · [在线文档](https://ifoohoo.github.io/skill-family-doc-render-site/) | ✓ | ✓ | ✓ | ✓ | — |
 | skill-family-test | 0.2.4 | `ifoohoo/skill-family-test` | ✓ | ✓ | ✓ | ✓ | ✓ |
 
@@ -86,9 +86,9 @@ git config --global --unset-all \
 Google Antigravity 通过官方中心目录管理插件，第三方技能族插件可直接将对应发布标签克隆至 `~/.gemini/config/plugins/<插件名>` 由宿主自动识别加载：
 
 - `foundation-adoption-review`（`0.39.2`）：`git clone --branch foundation-adoption-review-v0.39.2 https://github.com/ifoohoo/foundation-adoption-review.git ~/.gemini/config/plugins/foundation-adoption-review`
-- `release-skill`（`0.10.5`）：`git clone --branch release-skill-v0.10.5 https://github.com/ifoohoo/release-skill.git ~/.gemini/config/plugins/release-skill`
+- `release-skill`（`0.11.0`）：`git clone --branch release-skill-v0.11.0 https://github.com/ifoohoo/release-skill.git ~/.gemini/config/plugins/release-skill`
 - `skill-failure-auditor`（`1.1.20`）：`git clone --branch skill-failure-auditor-v1.1.20 https://github.com/ifoohoo/skill-failure-auditor.git ~/.gemini/config/plugins/skill-failure-auditor`
-- `skill-family-audit`（`1.1.67`）：`git clone --branch skill-family-audit-v1.1.67 https://github.com/ifoohoo/skill-family-audit.git ~/.gemini/config/plugins/skill-family-audit`
+- `skill-family-audit`（`1.1.68`）：`git clone --branch skill-family-audit-v1.1.68 https://github.com/ifoohoo/skill-family-audit.git ~/.gemini/config/plugins/skill-family-audit`
 - `skill-family-docs`（`0.7.0`）：`git clone --branch skill-family-docs-v0.7.0 https://github.com/ifoohoo/skill-family-docs.git ~/.gemini/config/plugins/skill-family-docs`
 - `skill-family-test`（`0.2.4`）：`git clone --branch skill-family-test-v0.2.4 https://github.com/ifoohoo/skill-family-test.git ~/.gemini/config/plugins/skill-family-test`
 

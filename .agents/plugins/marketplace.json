@@ -23,8 +23,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/release-skill",
-        "ref": "refs/tags/release-skill-v0.10.5",
-        "sha": "5844b325621c363173b17eb7b3a149baba506c52"
+        "ref": "refs/tags/release-skill-v0.11.0",
+        "sha": "9c17f8cb6eef3b2209dfc28a0b4f971354daf5b6"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -51,8 +51,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/skill-family-audit",
-        "ref": "refs/tags/skill-family-audit-v1.1.67",
-        "sha": "c51e60cdb70fb779190f9c68d7d4b8837d88ad45"
+        "ref": "refs/tags/skill-family-audit-v1.1.68",
+        "sha": "75c7f37965706b7557e74948768c7726ae6f4b17"
       },
       "policy": {
         "installation": "AVAILABLE",
