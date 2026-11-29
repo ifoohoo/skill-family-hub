@@ -4,7 +4,7 @@
     "name": "ifoohoo"
   },
   "metadata": {
-    "version": "20261129003800"
+    "version": "20261129114900"
   },
   "plugins": [
     {
@@ -12,7 +12,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/foundation-adoption-review",
-        "sha": "0fed4bd9e48546e0a804eb5cd0e7842655c4d779"
+        "sha": "f49d93244ba6a7d80011ce5da84cd998a3858390"
       },
       "category": "Developer Tools",
       "strict": true

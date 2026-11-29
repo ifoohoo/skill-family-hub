@@ -4,18 +4,18 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261129003800",
+  "version": "20261129114900",
   "plugins": [
     {
       "name": "foundation-adoption-review",
       "source": {
         "source": "github",
         "repo": "ifoohoo/foundation-adoption-review",
-        "ref": "foundation-adoption-review-v0.39.2",
-        "sha": "0fed4bd9e48546e0a804eb5cd0e7842655c4d779"
+        "ref": "foundation-adoption-review-v0.39.3",
+        "sha": "f49d93244ba6a7d80011ce5da84cd998a3858390"
       },
       "description": "Authorized initialization of a skill family engineering project from a proven minimal business Skill, plus read-only Foundation adoption diagnosis and static engineering checks.",
-      "version": "0.39.2"
+      "version": "0.39.3"
     },
     {
       "name": "release-skill",
@@ -55,11 +55,11 @@
       "source": {
         "source": "github",
         "repo": "ifoohoo/skill-family-docs",
-        "ref": "skill-family-docs-v0.7.0",
-        "sha": "8cb8336dce00d40965dc6a5d3d4719c5278ad472"
+        "ref": "skill-family-docs-v0.7.1",
+        "sha": "ebe89ac65cdd58ae80ac3ab8650a77fd42a190c7"
       },
       "description": "Five-host, five-skill plugin for Claude Code, Codex, Kimi Code, WorkBuddy/CodeBuddy, and Antigravity: planning, writing, building, and checking modern public documentation sites with skill-family-doc-render.",
-      "version": "0.7.0"
+      "version": "0.7.1"
     },
     {
       "name": "skill-family-test",

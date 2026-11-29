@@ -4,7 +4,7 @@
 
 Verified skill-family lifecycle plugins for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, and Kimi Code.
 
-**Marketplace version:** `20261129003800`
+**Marketplace version:** `20261129114900`
 
 This repository contains only the marketplace manifests — plugin implementations live in their own repositories.
 
@@ -66,11 +66,11 @@ git config --global --unset-all \
 
 | Plugin | Version | Source | Claude Code | CodeBuddy | Codex | Kimi Code | Qoder |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| foundation-adoption-review | 0.39.2 | `ifoohoo/foundation-adoption-review` · [Docs](https://ifoohoo.github.io/skill-family-foundation-site/) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| foundation-adoption-review | 0.39.3 | `ifoohoo/foundation-adoption-review` · [Docs](https://ifoohoo.github.io/skill-family-foundation-site/) | ✓ | ✓ | ✓ | ✓ | ✓ |
 | release-skill | 0.11.0 | `ifoohoo/release-skill` | ✓ | ✓ | ✓ | ✓ | ✓ |
 | skill-failure-auditor | 1.1.20 | `ifoohoo/skill-failure-auditor` | ✓ | ✓ | ✓ | ✓ | — |
 | skill-family-audit | 1.1.68 | `ifoohoo/skill-family-audit` | ✓ | ✓ | ✓ | — | — |
-| skill-family-docs | 0.7.0 | `ifoohoo/skill-family-docs` · [Docs](https://ifoohoo.github.io/skill-family-doc-render-site/) | ✓ | ✓ | ✓ | ✓ | — |
+| skill-family-docs | 0.7.1 | `ifoohoo/skill-family-docs` · [Docs](https://ifoohoo.github.io/skill-family-doc-render-site/) | ✓ | ✓ | ✓ | ✓ | — |
 | skill-family-test | 0.2.4 | `ifoohoo/skill-family-test` | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 "✓" means the plugin is listed in that platform's manifest; "—" means it is not. The `platforms` field in the source is the sole explicit distribution switch; CodeBuddy/WorkBuddy's official fallback to `.claude-plugin/plugin.json` does not change distribution status.
@@ -83,11 +83,11 @@ When using `skill-family-test` for test-plan validation, run-receipt recording, 
 
 Google Antigravity manages plugins through its official central directory. Third-party skill-family plugins can be cloned directly from their release tag into `~/.gemini/config/plugins/<plugin-name>` for automatic host discovery:
 
-- `foundation-adoption-review` (`0.39.2`): `git clone --branch foundation-adoption-review-v0.39.2 https://github.com/ifoohoo/foundation-adoption-review.git ~/.gemini/config/plugins/foundation-adoption-review`
+- `foundation-adoption-review` (`0.39.3`): `git clone --branch foundation-adoption-review-v0.39.3 https://github.com/ifoohoo/foundation-adoption-review.git ~/.gemini/config/plugins/foundation-adoption-review`
 - `release-skill` (`0.11.0`): `git clone --branch release-skill-v0.11.0 https://github.com/ifoohoo/release-skill.git ~/.gemini/config/plugins/release-skill`
 - `skill-failure-auditor` (`1.1.20`): `git clone --branch skill-failure-auditor-v1.1.20 https://github.com/ifoohoo/skill-failure-auditor.git ~/.gemini/config/plugins/skill-failure-auditor`
 - `skill-family-audit` (`1.1.68`): `git clone --branch skill-family-audit-v1.1.68 https://github.com/ifoohoo/skill-family-audit.git ~/.gemini/config/plugins/skill-family-audit`
-- `skill-family-docs` (`0.7.0`): `git clone --branch skill-family-docs-v0.7.0 https://github.com/ifoohoo/skill-family-docs.git ~/.gemini/config/plugins/skill-family-docs`
+- `skill-family-docs` (`0.7.1`): `git clone --branch skill-family-docs-v0.7.1 https://github.com/ifoohoo/skill-family-docs.git ~/.gemini/config/plugins/skill-family-docs`
 - `skill-family-test` (`0.2.4`): `git clone --branch skill-family-test-v0.2.4 https://github.com/ifoohoo/skill-family-test.git ~/.gemini/config/plugins/skill-family-test`
 
 ## Retired & Archived Plugins
