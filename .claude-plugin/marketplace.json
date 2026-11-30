@@ -4,73 +4,73 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261129114900",
+  "version": "20261130074700",
   "plugins": [
     {
       "name": "foundation-adoption-review",
       "source": {
         "source": "github",
         "repo": "ifoohoo/foundation-adoption-review",
-        "ref": "foundation-adoption-review-v0.39.3",
-        "sha": "f49d93244ba6a7d80011ce5da84cd998a3858390"
+        "ref": "foundation-adoption-review-v0.39.4",
+        "sha": "25bbf15f1f1f1142544566f2e2d8a3f0b40130d1"
       },
       "description": "Authorized initialization of a skill family engineering project from a proven minimal business Skill, plus read-only Foundation adoption diagnosis and static engineering checks.",
-      "version": "0.39.3"
+      "version": "0.39.4"
     },
     {
       "name": "release-skill",
       "source": {
         "source": "github",
         "repo": "ifoohoo/release-skill",
-        "ref": "release-skill-v0.11.0",
-        "sha": "9c17f8cb6eef3b2209dfc28a0b4f971354daf5b6"
+        "ref": "release-skill-v0.11.2",
+        "sha": "84a0394266ad0a6078de2388594f379999aa6591"
       },
       "description": "Safe preparation and frozen GitHub/npm production publishing with full happy end verification",
-      "version": "0.11.0"
+      "version": "0.11.2"
     },
     {
       "name": "skill-failure-auditor",
       "source": {
         "source": "github",
         "repo": "ifoohoo/skill-failure-auditor",
-        "ref": "skill-failure-auditor-v1.1.20",
-        "sha": "59221b31daa0a71ae759a4747e8db9acfb5d57a0"
+        "ref": "skill-failure-auditor-v1.1.23",
+        "sha": "713e3bb535c5d886490527e92402da6c27f02eba"
       },
       "description": "Failure mode diagnosis and post-mortem auditing for skill-family plugins",
-      "version": "1.1.20"
+      "version": "1.1.23"
     },
     {
       "name": "skill-family-audit",
       "source": {
         "source": "github",
         "repo": "ifoohoo/skill-family-audit",
-        "ref": "skill-family-audit-v1.1.68",
-        "sha": "75c7f37965706b7557e74948768c7726ae6f4b17"
+        "ref": "skill-family-audit-v1.1.70",
+        "sha": "c8b22fc15ccd140872e0bbad01a8b9b225629d2f"
       },
       "description": "Skill-family specification conformance, behavior, release and runtime auditing for skill-family plugins",
-      "version": "1.1.68"
+      "version": "1.1.70"
     },
     {
       "name": "skill-family-docs",
       "source": {
         "source": "github",
         "repo": "ifoohoo/skill-family-docs",
-        "ref": "skill-family-docs-v0.7.1",
-        "sha": "ebe89ac65cdd58ae80ac3ab8650a77fd42a190c7"
+        "ref": "skill-family-docs-v0.7.2",
+        "sha": "efda41866502f1e209b868f06eeefe86629b84ba"
       },
       "description": "Five-host, five-skill plugin for Claude Code, Codex, Kimi Code, WorkBuddy/CodeBuddy, and Antigravity: planning, writing, building, and checking modern public documentation sites with skill-family-doc-render.",
-      "version": "0.7.1"
+      "version": "0.7.2"
     },
     {
       "name": "skill-family-test",
       "source": {
         "source": "github",
         "repo": "ifoohoo/skill-family-test",
-        "ref": "skill-family-test-v0.2.4",
-        "sha": "48c129958c9c1b1fcdf46e925d352b47a97e80e9"
+        "ref": "skill-family-test-v0.3.0",
+        "sha": "9ed13509e4e0602365c40d2a6fe9053c723806a0"
       },
       "description": "Plans bounded tests for skill-family changes and organizes authorized execution, valid reuse, and result handoff under an accepted plan.",
-      "version": "0.2.4"
+      "version": "0.3.0"
     }
   ]
 }

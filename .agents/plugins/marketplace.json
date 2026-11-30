@@ -9,8 +9,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/foundation-adoption-review",
-        "ref": "refs/tags/foundation-adoption-review-v0.39.3",
-        "sha": "f49d93244ba6a7d80011ce5da84cd998a3858390"
+        "ref": "refs/tags/foundation-adoption-review-v0.39.4",
+        "sha": "25bbf15f1f1f1142544566f2e2d8a3f0b40130d1"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -23,8 +23,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/release-skill",
-        "ref": "refs/tags/release-skill-v0.11.0",
-        "sha": "9c17f8cb6eef3b2209dfc28a0b4f971354daf5b6"
+        "ref": "refs/tags/release-skill-v0.11.2",
+        "sha": "84a0394266ad0a6078de2388594f379999aa6591"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -37,8 +37,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/skill-failure-auditor",
-        "ref": "refs/tags/skill-failure-auditor-v1.1.20",
-        "sha": "59221b31daa0a71ae759a4747e8db9acfb5d57a0"
+        "ref": "refs/tags/skill-failure-auditor-v1.1.23",
+        "sha": "713e3bb535c5d886490527e92402da6c27f02eba"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -51,8 +51,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/skill-family-audit",
-        "ref": "refs/tags/skill-family-audit-v1.1.68",
-        "sha": "75c7f37965706b7557e74948768c7726ae6f4b17"
+        "ref": "refs/tags/skill-family-audit-v1.1.70",
+        "sha": "c8b22fc15ccd140872e0bbad01a8b9b225629d2f"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -65,8 +65,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/skill-family-docs",
-        "ref": "refs/tags/skill-family-docs-v0.7.1",
-        "sha": "ebe89ac65cdd58ae80ac3ab8650a77fd42a190c7"
+        "ref": "refs/tags/skill-family-docs-v0.7.2",
+        "sha": "efda41866502f1e209b868f06eeefe86629b84ba"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -79,8 +79,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/skill-family-test",
-        "ref": "refs/tags/skill-family-test-v0.2.4",
-        "sha": "48c129958c9c1b1fcdf46e925d352b47a97e80e9"
+        "ref": "refs/tags/skill-family-test-v0.3.0",
+        "sha": "9ed13509e4e0602365c40d2a6fe9053c723806a0"
       },
       "policy": {
         "installation": "AVAILABLE",

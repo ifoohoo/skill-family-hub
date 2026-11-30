@@ -4,7 +4,7 @@
     "name": "ifoohoo"
   },
   "metadata": {
-    "version": "20261129114900"
+    "version": "20261130074700"
   },
   "plugins": [
     {
@@ -12,7 +12,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/foundation-adoption-review",
-        "sha": "f49d93244ba6a7d80011ce5da84cd998a3858390"
+        "sha": "25bbf15f1f1f1142544566f2e2d8a3f0b40130d1"
       },
       "category": "Developer Tools",
       "strict": true
@@ -22,7 +22,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/release-skill",
-        "sha": "9c17f8cb6eef3b2209dfc28a0b4f971354daf5b6"
+        "sha": "84a0394266ad0a6078de2388594f379999aa6591"
       },
       "category": "DevOps",
       "strict": true
@@ -32,7 +32,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/skill-family-test",
-        "sha": "48c129958c9c1b1fcdf46e925d352b47a97e80e9"
+        "sha": "9ed13509e4e0602365c40d2a6fe9053c723806a0"
       },
       "category": "Developer Tools",
       "strict": true
