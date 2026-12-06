@@ -65,8 +65,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/skill-family-docs",
-        "ref": "refs/tags/skill-family-docs-v0.8.0",
-        "sha": "7553f4b4cfd637c795a66b32f4171420f7a9d4a8"
+        "ref": "refs/tags/skill-family-docs-v0.8.1",
+        "sha": "4b5cdb051c93fe2b99f17139d5d38387581f3ed8"
       },
       "policy": {
         "installation": "AVAILABLE",
