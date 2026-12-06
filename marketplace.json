@@ -4,7 +4,7 @@
     "name": "ifoohoo"
   },
   "metadata": {
-    "version": "20261206144600"
+    "version": "20261206170000"
   },
   "plugins": [
     {
@@ -32,7 +32,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/skill-family-test",
-        "sha": "f6f43feb7193edffcc0d905416bdd58a47dc6d2f"
+        "sha": "bae4f3cc1e323c843ebb902a86114b26acba95c6"
       },
       "category": "Developer Tools",
       "strict": true

@@ -79,8 +79,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/skill-family-test",
-        "ref": "refs/tags/skill-family-test-v0.4.0",
-        "sha": "f6f43feb7193edffcc0d905416bdd58a47dc6d2f"
+        "ref": "refs/tags/skill-family-test-v0.5.0",
+        "sha": "bae4f3cc1e323c843ebb902a86114b26acba95c6"
       },
       "policy": {
         "installation": "AVAILABLE",

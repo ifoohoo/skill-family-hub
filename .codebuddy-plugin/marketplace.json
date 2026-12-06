@@ -4,7 +4,7 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261206144600",
+  "version": "20261206170000",
   "plugins": [
     {
       "name": "foundation-adoption-review",
@@ -66,11 +66,11 @@
       "source": {
         "source": "github",
         "repo": "ifoohoo/skill-family-test",
-        "ref": "skill-family-test-v0.4.0",
-        "sha": "f6f43feb7193edffcc0d905416bdd58a47dc6d2f"
+        "ref": "skill-family-test-v0.5.0",
+        "sha": "bae4f3cc1e323c843ebb902a86114b26acba95c6"
       },
       "description": "Plans bounded tests for skill-family changes and organizes authorized execution, valid reuse, and result handoff under an accepted plan.",
-      "version": "0.4.0"
+      "version": "0.5.0"
     }
   ]
 }
