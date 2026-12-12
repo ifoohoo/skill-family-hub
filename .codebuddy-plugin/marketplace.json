@@ -4,7 +4,7 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261206170000",
+  "version": "20261213005600",
   "plugins": [
     {
       "name": "foundation-adoption-review",
@@ -55,11 +55,11 @@
       "source": {
         "source": "github",
         "repo": "ifoohoo/skill-family-docs",
-        "ref": "skill-family-docs-v0.8.1",
-        "sha": "4b5cdb051c93fe2b99f17139d5d38387581f3ed8"
+        "ref": "skill-family-docs-v0.9.0",
+        "sha": "045865628363e0bb418ac58e956c1a5cb65c8e06"
       },
       "description": "Five-host, five-skill plugin for Claude Code, Codex, Kimi Code, WorkBuddy/CodeBuddy, and Antigravity: planning, writing, building, and checking modern public documentation sites with skill-family-doc-render.",
-      "version": "0.8.1"
+      "version": "0.9.0"
     },
     {
       "name": "skill-family-test",
